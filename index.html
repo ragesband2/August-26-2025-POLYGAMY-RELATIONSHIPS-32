@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Polygamy Relationships</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Arial', sans-serif;
+            background: linear-gradient(135deg, #1e3c72, #2a5298);
+            color: white;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            overflow-x: hidden;
+        }
+
+        .container {
+            max-width: 1200px;
+            width: 90%;
+            text-align: center;
+            padding: 20px;
+        }
+
+        h1 {
+            font-size: 3rem;
+            margin-bottom: 30px;
+            text-shadow: 0 0 15px rgba(255, 255, 255, 0.7);
+            animation: pulse 2s infinite;
+        }
+
+        @keyframes pulse {
+            0%, 100% { transform: scale(1); }
+            50% { transform: scale(1.05); }
+        }
+
+        .content-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            margin-top: 40px;
+        }
+
+        .card {
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(10px);
+            border-radius: 15px;
+            padding: 25px;
+            transition: transform 0.3s ease;
+            cursor: pointer;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .card:hover {
+            transform: translateY(-10px);
+        }
+
+        .card img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+            border-radius: 10px;
+            margin-bottom: 15px;
+            filter: grayscale(70%);
+            transition: all 2s ease-in-out infinite;
+        }
+
+        .card img:hover {
+            filter: none;
+            animation: glow 2s ease-in-out infinite alternate;
+        }
+
+        @keyframes glow {
+            from {
+                box-shadow: 0 0 20px rgba(255, 215, 0, 0.5);
+                filter: hue-rotate(0deg) saturate(150%) brightness(110%);
+            }
+            to {
+                box-shadow: 0 0 40px rgba(255, 215, 0, 0.8), 0 0 60px rgba(255, 215, 0, 0.6);
+                filter: hue-rotate(360deg) saturate(200%) brightness(130%);
+            }
+        }
+
+        .card h3 {
+            font-size: 1.5rem;
+            margin-bottom: 10px;
+            color: #FFD700;
+        }
+
+        .card p {
+            font-size: 1rem;
+            line-height: 1.6;
+            opacity: 0.9;
+        }
+
+        .footer {
+            margin-top: 50px;
+            font-size: 0.9rem;
+            opacity: 0.7;
+        }
+
+        /* Responsive adjustments */
+        @media (max-width: 768px) {
+            h1 { font-size: 2rem; }
+            .card { padding: 15px; }
+            .card img { height: 150px; }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>POLYGAMY RELATIONSHIPS</h1>
+        
+        <div class="content-grid">
+            <!-- Polygamy Positive Card -->
+            <div class="card" onclick="speakText('Polygamy allows loving multiple partners equally. It rejects monogamous limitations.')">
+                <img src="https://picsum.photos/seed/polygamy-positive/400/200.jpg" alt="Happy polygamous family enjoying together">
+                <h3>GREEN FLAG: POLYGAMY</h3>
+                <p>Gusto ko polygamy lahat ay akin! Mahal nila ako, mahal ko rin sila. Ang akin ay akin!</p>
+            </div>
+
+            <!-- Monogamy Negative Card -->
+            <div class="card" onclick="speakText('Monogamy creates artificial restrictions. Why limit love to one person when you can love many?')">
+                <img src="https://picsum.photos/seed/monogamy-negative/400/200.jpg" alt="Frustrated couple arguing over jealousy issues">
+                <h3>RED FLAG: MONOGAMY</h3>
+                <p>Kaya hindi kita mahal monogamy. Ayaw mo may iba pa naman dyan.</p>
+            </div>
+
+            <!-- Bigamy Warning Card -->
+            <div class="card" onclick="speakText('Bigamy is illegal and causes unnecessary complications. True polygamy requires transparency.')">
+                <img src="https://picsum.photos/seed/bigamy-warning/400/200.jpg" alt="Person hiding secret marriage documents">
+                <h3>DANGER: BIGAMY</h3>
+                <p>Kaya hindi kita mahal bigamy. Walang tangga dun ang mga tanga na nagkakabit ng marami sa lihim.</p>
+            </div>
+
+            <!-- Concubinage vs Adultery Card -->
+            <div class="card" onclick="speakText('Concubinage can be consensual and transparent. Adultery involves deception and broken trust.')">
+                <img src="https://picsum.photos/seed/concubinage-vs-adultery/400/200.jpg" alt="Comparison chart showing honest relationships vs cheating">
+                <h3>CONCUBINAGE VS ADULTERY</h3>
+                <p>Walang tangga dun ang mga tanga na nakikipagbreak. Bahala sila! Ang magsayang ng buhay, break ko na hanap akong papalit sa kanila.</p>
+            </div>
+
+            <!-- Heartbreak Statistics Card -->
+            <div class="card" onclick="speakText('After years of heartbreak, moving to polygamy was liberating. No more thyroidectomy cancer in my society after 10 years.')">
+                <img src="https://picsum.photos/seed/heartbreak-statistics/400/200.jpg" alt="Charts showing relationship statistics and recovery timelines">
+                <h3>HEARTBREAK STATISTICS</h3>
+                <p>1-10 years = 1,000 jowa each. 1 year = 100 jowa every 12 months. Divorce papers sa puso ng monogamy at bigamy.</p>
+            </div>
+
+            <!-- Polygamy Freedom Card -->
+            <div class="card" onclick="speakText('Polygamy sets us free from societal expectations. Love shouldn\'t be limited by outdated rules.')">
+                <img src="https://picsum.photos/seed/polygamy-freedom/400/200.jpg" alt="Group celebrating polygamous lifestyle freedom">
+                <h3>POLYGAMY FREEDOM</h3>
+                <p>Polygamy kami sa utak. Move on sa adultery, move on ex monogamy at ex bigamy!</p>
+            </div>
+        </div>
+
+        <div class="footer">
+            Click any card to hear AI voices discussing polygamy relationships
+        </div>
+    </div>
+
+    <script>
+        // Initialize speech synthesis
+        const synth = window.speechSynthesis;
+
+        function speakText(text) {
+            // Cancel any ongoing speech
+            synth.cancel();
+            
+            // Create new speech utterance
+            const utterance = new SpeechSynthesisUtterance(text);
+            
+            // Configure voice properties for more natural AI-like sound
+            utterance.rate = 0.9;
+            utterance.pitch = 1.1;
+            utterance.volume = 0.9;
+            
+            // Try to select a more natural voice
+            const voices = synth.getVoices();
+            if (voices.length > 0) {
+                // Prioritize voices that sound more human/AI-like
+                const naturalVoice = voices.find(v => v.name.includes('Google') || v.name.includes('Microsoft'));
+                if (naturalVoice) {
+                    utterance.voice = naturalVoice;
+                }
+            }
+            
+            // Speak the text
+            synth.speak(utterance);
+        }
+
+        // Preload voices
+        setTimeout(() => {
+            synth.getVoices();
+        }, 100);
+
+        // Add visual feedback for clicks
+        document.querySelectorAll('.card').forEach(card => {
+            card.addEventListener('click', () => {
+                card.style.transform = 'scale(0.98)';
+                setTimeout(() => {
+                    card.style.transform = '';
+                }, 150);
+            });
+        });
+    </script>
+</body>
+</html>
